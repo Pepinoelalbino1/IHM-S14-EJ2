@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Digital</title>
+
+    <!--Tipografías: Fredoka (display redondeado, apetitosa) + Inter (cuerpo legible)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Header-->
+    <header>
+        <div class="topbar">
+            <span class="logo">🍴 Restaurante <span class="dot">Digital</span></span>
+            <!--RF05: Botón hamburguesa-->
+            <button class="hamburger" id="btnMenu" aria-label="Abrir menú" aria-expanded="false">&equiv;</button>
+        </div>
+        <nav id="menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu-comida">Menú</a></li>
+                <li><a href="#promociones">Promociones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+        <p class="eyebrow">Bienvenido</p>
+        <h1>Restaurante Digital</h1>
+        <p>
+            Disfruta de los mejores platillos preparados con ingredientes frescos
+            y de alta calidad. Realiza tu pedido desde tu mesa de forma rápida y sencilla.
+        </p>
+    </section>
+    
+    <!--Hero-->
+    <section class="hero">
+        <p class="eyebrow">Carta del día</p>
+        <h1>Pide desde tu mesa</h1>
+        <p>Toca «Agregar» en cada plato y revisa tu pedido abajo- Sin apps, sin filas</p>
+    </section>
+
+    <!-- MENÚ -->
+    <section class="section" id="menu-comida">
+        <h2>Nuestro Menú</h2>
+        <p>
+            Explora nuestra variedad de hamburguesas, pizzas, tacos, bebidas y
+            mucho más. Todos nuestros platos son preparados al momento para
+            garantizar el mejor sabor.
+        </p>
+    </section>
+
+    <!--Grid de tarjetas-->
+    <main class="grid" id="grid"></main>
+
+    <!-- PROMOCIONES -->
+    <section class="section" id="promociones">
+        <h2>Promociones Especiales</h2>
+
+        <div class="promo-container">
+            <div class="promo-card">
+                <h3>🍔 Combo Hamburguesa</h3>
+                <p>Hamburguesa + Papas + Bebida</p>
+                <strong>S/. 25.00</strong>
+            </div>
+
+            <div class="promo-card">
+                <h3>🍕 Martes de Pizza</h3>
+                <p>2 pizzas personales por el precio de 1.</p>
+                <strong>50% OFF</strong>
+            </div>
+
+            <div class="promo-card">
+                <h3>🥤 Bebida Gratis</h3>
+                <p>Por compras mayores a S/. 40.</p>
+                <strong>Promoción válida todo el mes</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+        <h2>Contáctanos</h2>
+    
+        <p>📍 Av. Principal 123, Lima - Perú</p>
+        <p>📞 +51 999 888 777</p>
+        <p>✉️ contacto@restaurantedigital.com</p>
+    
+        <form class="contact-form">
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <textarea placeholder="Escribe tu mensaje" rows="5" required></textarea>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <!--Barra de pedidos-->
+    <div class="order-bar">
+        <div>
+            <div class="label">Tu pedido</div>
+            <div class="count">Pedidos</div>
+        </div>
+        <div class="badge" id="contador">0</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
